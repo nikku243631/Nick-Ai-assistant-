@@ -43,7 +43,7 @@ jobs:
           cp "$KWS_DIR"/tokens.txt app/src/main/assets/kws/
 
           echo "Generating BPE wake-word keywords.txt for Hey Nick..."
-          python3 -m pip install --quiet sherpa-onnx click sentencepiece
+          python3 -m pip install --quiet sherpa-onnx click sentencepiece pypinyin
           cat << 'EOF' > /tmp/keywords_raw.txt
           HEY NICK :1.6 #0.25 @HEY_NICK
           HEY NICS :1.6 #0.25 @HEY_NICS
